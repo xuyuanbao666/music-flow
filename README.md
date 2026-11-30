@@ -33,10 +33,9 @@
 - 最近播放记录
 - 播放列表管理
 
-### 🔍 多源搜索
-- 网易云音乐搜索
-- Subsonic 服务器支持
-- 统一搜索界面
+### 🔍 在线搜索（可选）
+- 默认禁用；配置有合法授权的 `VITE_NETEASE_API_URL` 后才启用网易云音乐搜索。
+- v0.2.0 不包含 Subsonic 接入或多端同步。
 
 ### ⌨️ 快捷键
 - `空格` - 播放/暂停
@@ -53,6 +52,8 @@
 - 主题切换
 
 ## 🚀 快速开始
+
+**使用已发布的 Web 版：** 从 [v0.2.0 发布页](https://github.com/xuyuanbao666/music-flow/releases/tag/v0.2.0) 下载 `musicflow-v0.2.0-web.zip`，解压并部署到 HTTPS 静态网站的 `/music-flow/` 路径；不要直接双击 `index.html`。本地模式无需账号。`SHA256SUMS.txt` 可用于校验下载文件。
 
 ### 环境要求
 - Node.js >= 18
@@ -162,7 +163,7 @@ music-flow/
 - 左侧导航栏
 - 首页：最近播放 + 收藏
 - 音乐库：文件导入
-- 搜索：多源搜索
+- 搜索：在线音源需要另行配置
 
 ### 播放器
 - 底部播放栏
@@ -255,9 +256,9 @@ MIT License
 - GitHub: [xuyuanbao666](https://github.com/xuyuanbao666)
 - 项目地址: [music-flow](https://github.com/xuyuanbao666/music-flow)
 
-## v0.2.0 基础重构（开发中）
+## v0.2.0 Web 版
 
 - 本地文件保存在浏览器 IndexedDB；旧版临时链接无法迁移，请重新导入。清除站点数据会删除本地音乐库。
 - 本地模式无需账号；云服务尚需部署。API 必须配置至少 32 字符的 JWT_SECRET、DATABASE_URL，以及允许访问的 CORS_ORIGINS。Web 构建时设置 VITE_API_URL。
 - 在线搜索默认禁用；仅在配置有合法授权的 VITE_NETEASE_API_URL 服务后启用。尚未完成 Subsonic 接入及多端同步。
-- 本阶段未实现原生安装包、完整元数据解析或正式发布。
+- 本版本已发布 Web 安装包；不提供原生安装包，完整元数据解析尚未实现。
