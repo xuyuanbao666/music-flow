@@ -33,10 +33,9 @@ Cross-platform High-quality Music Player
 - Recently played history
 - Playlist management
 
-### 🔍 Multi-source Search
-- NetEase Cloud Music search
-- Subsonic server support
-- Unified search interface
+### 🔍 Optional online search
+- Disabled by default. NetEase Cloud Music search requires a licensed `VITE_NETEASE_API_URL` service.
+- Subsonic and cross-device sync are not included in v0.2.0.
 
 ### ⌨️ Keyboard Shortcuts
 - `Space` - Play/Pause
@@ -53,6 +52,8 @@ Cross-platform High-quality Music Player
 - Theme toggle
 
 ## 🚀 Quick Start
+
+**Use the published Web build:** Download `musicflow-v0.2.0-web.zip` from the [v0.2.0 release](https://github.com/xuyuanbao666/music-flow/releases/tag/v0.2.0). Extract and serve it at `/music-flow/` on an HTTPS static site; do not double-click `index.html`. Local mode needs no account. Use `SHA256SUMS.txt` to verify the archive. This release does not include native installers.
 
 ### Prerequisites
 - Node.js >= 18
@@ -162,7 +163,7 @@ music-flow/
 - Left sidebar navigation
 - Home: Recently played + Favorites
 - Music Library: File import
-- Search: Multi-source search
+- Search: an online source must be configured separately
 
 ### Player
 - Bottom playback bar
@@ -232,34 +233,7 @@ POST /api/sync/favorites  - Sync favorites
 
 ## 🚀 Deployment
 
-### Vercel (Recommended)
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-```
-
-### Netlify
-```bash
-# Build
-pnpm build
-
-# Deploy dist folder to Netlify
-```
-
-### Docker
-```dockerfile
-FROM node:18-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-RUN npm run build
-EXPOSE 3000
-CMD ["npm", "start"]
-```
+The packaged Web build expects the `/music-flow/` base path. See the [release instructions](./docs/release-v0.2.0.md) for hosting details.
 
 ## 🤝 Contributing
 
