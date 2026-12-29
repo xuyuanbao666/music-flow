@@ -4,6 +4,8 @@
 
 **[下载 Web 版 v0.2.0](https://github.com/xuyuanbao666/music-flow/releases/tag/v0.2.0)** · [原生客户端开发与构建记录](https://github.com/xuyuanbao666/music-flow/pull/2)
 
+[v0.3.0 原生端验证](https://github.com/xuyuanbao666/music-flow/actions/runs/52449069358) 已通过 Android、iOS 模拟器、Windows、macOS 和 Linux 的构建与播放检查。[验证范围和限制](docs/v0.3.0-verification.md) 包括测试音频输出方式与签名状态。
+
 当前公开下载为 Web 压缩包。v0.2.0 不提供原生安装包或跨设备同步，曲库与设置保存在当前设备。
 
 [English Version](./README_EN.md)
