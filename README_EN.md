@@ -1,6 +1,10 @@
 # 🎵 MusicFlow
 
-Cross-platform High-quality Music Player
+Play local music in your browser with synced lyrics, an equalizer and a spectrum display. No account is required for local playback.
+
+**[Download Web v0.2.0](https://github.com/xuyuanbao666/music-flow/releases/tag/v0.2.0)** · [Native client development and build results](https://github.com/xuyuanbao666/music-flow/pull/2)
+
+The public v0.2.0 download is a Web archive. It does not include native installers or cross-device sync.
 
 [中文版](./README.md)
 

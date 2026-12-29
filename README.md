@@ -1,6 +1,10 @@
 # 🎵 MusicFlow
 
-三端互通高音质音乐播放器 - Cross-platform High-quality Music Player
+在浏览器里播放本地音乐，配合歌词、均衡器和频谱使用。无需注册即可导入自己的文件。
+
+**[下载 Web 版 v0.2.0](https://github.com/xuyuanbao666/music-flow/releases/tag/v0.2.0)** · [原生客户端开发与构建记录](https://github.com/xuyuanbao666/music-flow/pull/2)
+
+当前公开下载为 Web 压缩包。v0.2.0 不提供原生安装包或跨设备同步，曲库与设置保存在当前设备。
 
 [English Version](./README_EN.md)
 
